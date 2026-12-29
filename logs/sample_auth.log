@@ -1,0 +1,10 @@
+Dec  4 08:10:01 ubuntu sshd[1201]: Accepted publickey for alice from 192.0.2.10 port 52201 ssh2
+Dec  4 08:12:11 ubuntu sshd[1202]: Failed password for invalid user admin from 198.51.100.23 port 50101 ssh2
+Dec  4 08:12:15 ubuntu sshd[1203]: Failed password for invalid user admin from 198.51.100.23 port 50102 ssh2
+Dec  4 08:12:19 ubuntu sshd[1204]: Failed password for invalid user admin from 198.51.100.23 port 50103 ssh2
+Dec  4 08:12:23 ubuntu sshd[1205]: Failed password for invalid user admin from 198.51.100.23 port 50104 ssh2
+Dec  4 08:12:27 ubuntu sshd[1206]: Failed password for invalid user admin from 198.51.100.23 port 50105 ssh2
+Dec  4 08:15:02 ubuntu sshd[1207]: Accepted password for bob from 192.0.2.15 port 52210 ssh2
+Dec  4 08:16:40 ubuntu systemd[1]: A sample service warning occurred
+Dec  4 08:17:01 ubuntu app[1310]: ERROR: sample application could not reach local test service
+Dec  4 08:18:05 ubuntu kernel: INFO: sample kernel event
